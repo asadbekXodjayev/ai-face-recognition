@@ -1,0 +1,17 @@
+# FastAPI stack
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+
+# Deep learning / analysis
+deepface>=0.0.92
+tf-keras>=2.16            # DeepFace needs this on TensorFlow 2.16+
+face-recognition>=1.3.0   # requires dlib (needs cmake + a C++ toolchain)
+opencv-python>=4.9
+numpy>=1.26
+Pillow>=10.2
+
+# PyTorch (CPU build is fine for dev; see README for GPU)
+torch>=2.2
+torchvision>=0.17

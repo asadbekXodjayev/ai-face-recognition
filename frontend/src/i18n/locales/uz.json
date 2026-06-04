@@ -1,0 +1,106 @@
+{
+  "app": {
+    "name": "FACESCAN",
+    "tagline": "Biometrik tahlil terminali"
+  },
+  "common": {
+    "cancel": "Bekor qilish",
+    "save": "Saqlash",
+    "delete": "O‘chirish",
+    "close": "Yopish",
+    "retry": "Qayta urinish",
+    "loading": "Yuklanmoqda…"
+  },
+  "header": {
+    "registerFace": "Yuzni ro‘yxatga olish",
+    "profiles_one": "{{count}} profil",
+    "profiles_other": "{{count}} ta profil"
+  },
+  "status": {
+    "online": "Tizim ulangan",
+    "connecting": "Ulanmoqda…",
+    "offline": "Server ulanmagan",
+    "recognitionOff": "Aniqlash o‘chiq"
+  },
+  "camera": {
+    "requesting": "Kameraga ruxsat so‘ralmoqda…",
+    "live": "JONLI",
+    "scanning": "SKANER QILINMOQDA",
+    "noFace": "Yuz aniqlanmadi",
+    "deniedTitle": "Kameraga ruxsat berilmadi",
+    "deniedBody": "FaceScan yuzlarni real vaqtda tahlil qilish uchun veb-kameraga muhtoj.",
+    "deniedHint": "Brauzeringizdagi sayt sozlamalarida kameraga ruxsat bering, so‘ng sahifani qayta yuklang."
+  },
+  "analysis": {
+    "title": "Jonli tahlil",
+    "faces": "Aniqlangan yuzlar",
+    "age": "Yosh",
+    "gender": "Jins",
+    "emotion": "Kayfiyat",
+    "processing": "Qayta ishlanmoqda",
+    "idle": "Obyekt kutilmoqda",
+    "years": "yosh"
+  },
+  "stats": {
+    "title": "Biometrik ko‘rsatkichlar",
+    "emotionBreakdown": "Hissiyot spektri",
+    "identity": "Shaxs",
+    "headPose": "Bosh holati",
+    "noData": "Signal yo‘q",
+    "registeredList": "Ro‘yxatga olingan profillar",
+    "emptyRegistry": "Hali profillar qo‘shilmagan",
+    "horizontal": "Gorizontal",
+    "vertical": "Vertikal"
+  },
+  "identity": {
+    "confirmed": "Shaxs tasdiqlandi",
+    "unknown": "Noma’lum obyekt",
+    "match": "moslik {{distance}}"
+  },
+  "register": {
+    "title": "Yangi yuz qo‘shish",
+    "description": "Joriy kadrni oling va profil nomini belgilang.",
+    "nameLabel": "Profil nomi",
+    "namePlaceholder": "masalan, Alisa",
+    "submit": "Qo‘shish",
+    "submitting": "Qo‘shilmoqda…",
+    "preview": "Olingan kadr",
+    "noImage": "Kadr olinmadi — kamerani yuzga qarating va qaytadan urinib ko‘ring.",
+    "nameRequired": "Iltimos, ism kiriting."
+  },
+  "emotions": {
+    "happy": "Xursand",
+    "sad": "G‘amgin",
+    "angry": "Jahli chiqqan",
+    "surprise": "Hayratlangan",
+    "fear": "Qo‘rqqan",
+    "disgust": "Jirkangan",
+    "neutral": "Betaraf"
+  },
+  "gender": {
+    "man": "Erkak",
+    "woman": "Ayol",
+    "unknown": "Noma’lum"
+  },
+  "pose": {
+    "left": "Chap",
+    "right": "O‘ng",
+    "up": "Yuqori",
+    "down": "Past",
+    "center": "Markaz"
+  },
+  "toast": {
+    "warmupStart": "Tahlil modellari tayyorlanmoqda…",
+    "warmupReady": "Modellar tayyor",
+    "warmupFail": "Modellarni tayyorlab bo‘lmadi — birinchi skaner sekin bo‘lishi mumkin",
+    "registerSuccess": "{{name}} muvaffaqiyatli qo‘shildi",
+    "registerFail": "Qo‘shishda xatolik: {{error}}",
+    "deleteSuccess": "Profil o‘chirildi",
+    "deleteFail": "Profilni o‘chirib bo‘lmadi: {{error}}",
+    "analyzeFail": "Tahlil xatosi: {{error}}",
+    "recognitionUnavailable": "Serverda aniqlash o‘chiq — qo‘shish imkonsiz"
+  },
+  "language": {
+    "label": "Til"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "app": {
+    "name": "FACESCAN",
+    "tagline": "Biometric analysis terminal"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "close": "Close",
+    "retry": "Retry",
+    "loading": "Loading…"
+  },
+  "header": {
+    "registerFace": "Register Face",
+    "profiles_one": "{{count}} profile",
+    "profiles_other": "{{count}} profiles"
+  },
+  "status": {
+    "online": "System online",
+    "connecting": "Connecting…",
+    "offline": "Backend offline",
+    "recognitionOff": "Recognition offline"
+  },
+  "camera": {
+    "requesting": "Requesting camera access…",
+    "live": "LIVE",
+    "scanning": "SCANNING",
+    "noFace": "No face detected",
+    "deniedTitle": "Camera access denied",
+    "deniedBody": "FaceScan needs your webcam to analyze faces in real time.",
+    "deniedHint": "Enable camera permission in your browser's site settings, then reload the page."
+  },
+  "analysis": {
+    "title": "Live Analysis",
+    "faces": "Faces detected",
+    "age": "Age",
+    "gender": "Gender",
+    "emotion": "Mood",
+    "processing": "Processing",
+    "idle": "Awaiting subject",
+    "years": "yrs"
+  },
+  "stats": {
+    "title": "Biometric Readout",
+    "emotionBreakdown": "Emotion spectrum",
+    "identity": "Identity",
+    "headPose": "Head orientation",
+    "noData": "No signal",
+    "registeredList": "Registered profiles",
+    "emptyRegistry": "No profiles enrolled yet",
+    "horizontal": "Horizontal",
+    "vertical": "Vertical"
+  },
+  "identity": {
+    "confirmed": "Identity confirmed",
+    "unknown": "Unknown subject",
+    "match": "match {{distance}}"
+  },
+  "register": {
+    "title": "Enroll new face",
+    "description": "Capture the current frame and assign a profile name.",
+    "nameLabel": "Profile name",
+    "namePlaceholder": "e.g. Alice",
+    "submit": "Enroll",
+    "submitting": "Enrolling…",
+    "preview": "Captured frame",
+    "noImage": "No frame captured — point the camera at a face and try again.",
+    "nameRequired": "Please enter a name."
+  },
+  "emotions": {
+    "happy": "Happy",
+    "sad": "Sad",
+    "angry": "Angry",
+    "surprise": "Surprised",
+    "fear": "Fearful",
+    "disgust": "Disgusted",
+    "neutral": "Neutral"
+  },
+  "gender": {
+    "man": "Male",
+    "woman": "Female",
+    "unknown": "Unknown"
+  },
+  "pose": {
+    "left": "Left",
+    "right": "Right",
+    "up": "Up",
+    "down": "Down",
+    "center": "Center"
+  },
+  "toast": {
+    "warmupStart": "Warming up analysis models…",
+    "warmupReady": "Models ready",
+    "warmupFail": "Could not warm up models — first scan may be slow",
+    "registerSuccess": "{{name}} enrolled successfully",
+    "registerFail": "Enrollment failed: {{error}}",
+    "deleteSuccess": "Profile removed",
+    "deleteFail": "Could not remove profile: {{error}}",
+    "analyzeFail": "Analysis error: {{error}}",
+    "recognitionUnavailable": "Recognition is offline on the server — enrollment is disabled"
+  },
+  "language": {
+    "label": "Language"
+  }
+}
